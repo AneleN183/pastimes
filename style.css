@@ -164,3 +164,23 @@ footer {
     color: #faf7f4;
     font-size: 0.9rem;
 }
+
+.product-card .btn-view, 
+.product-card a.btn-view {
+    background-color: var(--brown);
+    color: #ffffff;
+    border:none;
+    padding:10px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    cursor:pointer; 
+    text-decoration:none;
+    display: inline-block;
+    transition:var(--transition);
+}
+.product-card .btn-view:hover,
+.product-card a.btn-view:hover {
+    background-color: #b8721f;
+    color: #ffffff
+}
