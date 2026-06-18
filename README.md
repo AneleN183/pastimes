@@ -1,0 +1,1 @@
+This is code for a seond hand thrifting store called Pastimes. This website was built using PHP. It is connected to a database, where PHPMyAdmin was used. The assignment is a Portfolio of Evidence for our Web Development module where we were tasked to add in some feautures that help the user navigate throught the assignment more efficiently. 
