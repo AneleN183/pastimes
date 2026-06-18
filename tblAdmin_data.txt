@@ -1,0 +1,5 @@
+Admin User;admin@pastimes.com;IamtheAdminP$;Administrator
+John Admin;jadmin@pastimes.com;adminpass456;John
+Sarah Manager;sarah@pastimes.com;manager789;Sarah
+Mike Superuser;mike@pastimes.com;super321;Mike
+Lisa Owner;lisa@pastimes.com;owner654;Lisa

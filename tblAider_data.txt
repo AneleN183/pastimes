@@ -1,0 +1,5 @@
+Support Aider;support@pastimes.com;helper123;Technical Support
+Sales Aider;sales@pastimes.com;helper456;Sales Team
+Shipping Aider;shipping@pastimes.com;helper789;Shipping Dept
+Returns Aider;returns@pastimes.com;helper321;Returns Dept
+Marketing Aider;marketing@pastimes.com;helper654;Marketing Team

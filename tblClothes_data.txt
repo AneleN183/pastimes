@@ -1,0 +1,6 @@
+Vintage Denim Jacket;Classic 90s style denim jacket;450.00;menswear;images/vintage denim jacket.jpg;15
+Retro Floral Dress;Beautiful 70s vintage floral dress;380.00;womenswear;images/retro floral dress.jpg;8
+Hardcover Classic Book;First edition vintage classic novel;120.00;books;images/hard cover classic book.jpg;25
+Leather Messenger Bag;Genuine leather vintage bag;650.00;menswear;images/leather vintage bag.jpg;5
+Vintage Silk Scarf;Elegant Italian silk scarf;250.00;womenswear;images/vintage silk scarf.jpg;12
+Poetry Collection;Rare 1960s poetry anthology;95.00;books;images/poetry collection.jpg;3

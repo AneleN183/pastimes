@@ -1,0 +1,166 @@
+/* 1. Root Variables & Reset */
+:root {
+    --white: #fffffb;
+    --red: #f70202;
+    --light-yellow: #fcfaf5;
+    --brown: #db8e29;
+    --transition: all 0.3s ease;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(white);
+    color: var(white);
+    line-height: 1.6;
+}
+
+/* 2. Header & Navigation */
+header {
+    background-color: var(black);
+    color: var(black);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header .logo h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    letter-spacing: 3px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+nav ul li a:hover {
+    color: #f8f7f6;
+}
+
+/* 3. Category Grid (Menswear, Womenswear, Books) */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 40px 5%;
+}
+
+.product-card {
+    background: var(--white);
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: var(--transition);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* 4. Forms (Login, Register, Checkout) */
+.form-container, .checkout-container {
+    max-width: 450px;
+    margin: 50px auto;
+    background: var(--cream-white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    margin-top: 0;
+    color: var(--cream-white);
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #f7f6f4;
+    border-radius: 6px;
+    box-sizing: border-box; /* Essential for alignment */
+}
+
+/* 5. Buttons */
+.btn-submit, .btn-add, .btn-view {
+    background-color: var(--white);
+    color: var(--light-brown);
+    border: none;
+    padding: 14px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: var(--transition);
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-submit:hover {
+    background-color: var(--light-brown);
+}
+
+/* 6. Cart Table */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.cart-table th {
+    text-align: left;
+    background: #ebeaea;
+    padding: 12px;
+}
+
+.cart-table td {
+    padding: 12px;
+    border-bottom: 1px solid #f7f4f4;
+}
+
+/* 7. Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #faf7f4;
+    font-size: 0.9rem;
+}
